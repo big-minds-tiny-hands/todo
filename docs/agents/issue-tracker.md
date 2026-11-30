@@ -15,7 +15,7 @@ Use `~/bin/linear` for every operation. Do not use the Linear MCP. A guard block
 - **Create an issue**: `linear gql` with the `issueCreate` mutation. Always set `teamId` and `projectId` to the values above. Pass the title and markdown body as GraphQL variables, never interpolated into the query string.
 - **Comment**: `linear comment <NUM> [body | -]`. It parents the comment to the GitHub-synced thread, so the comment also shows on the GitHub issue. Add `--top-level` for a Linear-only comment.
 - **Change state**: `linear state <NUM> <StateName>`. States: Triage, Backlog, Todo, In Progress, Done, Canceled, Duplicate.
-- **Apply or remove labels**: the `issueUpdate` mutation with `addedLabelIds` / `removedLabelIds`. Label IDs are in `triage-labels.md`.
+- **Apply or remove labels**: the `issueUpdate` mutation with `addedLabelIds` / `removedLabelIds`. Label IDs are in `~/repos/big-minds-tiny-hands/bmth-home/docs/agents/triage-labels.md`.
 - **Close**: `linear state <NUM> Done` (or `Canceled`), after a resolution comment.
 - **Reference an issue**: write `ENG-<NUM>`. Do not use the GitHub number. In a PR body, `Fixes ENG-<NUM>` links the PR in Linear.
 

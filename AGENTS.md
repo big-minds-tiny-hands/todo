@@ -16,7 +16,7 @@ Issues live in Linear (ENG team, Todo project) and sync to GitHub issues in `big
 
 ### Triage labels
 
-The five default labels (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`), in Linear's Execution Readiness group. See `docs/agents/triage-labels.md`.
+The five default labels (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`), in Linear's Execution Readiness group. Their Linear ids are in `~/repos/big-minds-tiny-hands/bmth-home/docs/agents/triage-labels.md`.
 
 ### Domain docs
 
