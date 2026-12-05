@@ -12,7 +12,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ### Issue tracker
 
-Issues live in Linear (OPS team, Todo project). They do not sync to GitHub. Use `~/bin/linear`. See `docs/agents/issue-tracker.md`.
+Issues live in Linear (OPS team, Todo project). Use the Linear MCP. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
