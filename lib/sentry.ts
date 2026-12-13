@@ -46,6 +46,7 @@ export function sentryInitOptions(config: SentryConfig) {
   return {
     dsn: config.dsn,
     environment: config.environment,
+    release: process.env.NEXT_PUBLIC_VERCEL_GIT_COMMIT_SHA,
     sendDefaultPii: false,
     tracesSampleRate: 1,
     beforeBreadcrumb: dropUiBreadcrumb,
