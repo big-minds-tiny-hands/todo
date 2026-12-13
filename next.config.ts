@@ -44,14 +44,19 @@ const nextConfig: NextConfig = {
   },
 };
 
-const uploadSourceMaps = Boolean(process.env.SENTRY_AUTH_TOKEN);
+const release = process.env.VERCEL_GIT_COMMIT_SHA;
+const uploadSourceMaps = Boolean(release && process.env.SENTRY_AUTH_TOKEN);
 
 export default withSentryConfig(nextConfig, {
   org: SENTRY_ORG,
   project: SENTRY_PROJECT,
   silent: !process.env.CI,
   telemetry: false,
-  sourcemaps: { disable: !uploadSourceMaps },
-  release: { create: uploadSourceMaps },
+  sourcemaps: { disable: !uploadSourceMaps, deleteSourcemapsAfterUpload: true },
+  release: {
+    name: release,
+    create: uploadSourceMaps,
+    setCommits: release && uploadSourceMaps ? { repo: "big-minds-tiny-hands/todo", commit: release } : false,
+  },
   tunnelRoute: SENTRY_TUNNEL_ROUTE,
 });
