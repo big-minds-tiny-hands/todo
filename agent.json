@@ -1,0 +1,35 @@
+{
+  "features": [
+    {
+      "name": "placement",
+      "paths": [
+        "lib/placement.ts",
+        "scripts/check-placement.mjs",
+        "convex/**"
+      ],
+      "verify": [
+        "node",
+        "scripts/check-placement.mjs"
+      ],
+      "invariant": "Every open task has one placement. Missed planned days return to the pool."
+    },
+    {
+      "name": "release",
+      "paths": [
+        "lib/sentry.ts",
+        "instrumentation*"
+      ],
+      "verify": [
+        "node",
+        "--test",
+        "scripts/check-sentry.mjs"
+      ],
+      "invariant": "Client and server use the build revision."
+    }
+  ],
+  "rules": [
+    "lib/placement.ts",
+    "scripts/check-sentry.mjs"
+  ],
+  "model": "scripts/check-placement.mjs"
+}

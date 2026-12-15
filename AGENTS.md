@@ -25,3 +25,9 @@ End-to-end tests use e2e; read .agents/skills/e2e/SKILL.md before writing or run
 ### Domain docs
 
 Single-context: `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+## Verification
+
+Read [agent.json](agent.json) for the source paths, expected behavior and commands.
+Start with `node scripts/check-placement.mjs` on a supported runner.
+Keep a synthetic failing case, verify the repair and link the result to the tested commit.
